@@ -1,8 +1,12 @@
 version: 0.0
 os: linux
+
 files:
   - source: /
     destination: /home/ec2-user/node-app
+
+file_exists_behavior: OVERWRITE
+
 hooks:
   ApplicationStart:
     - location: scripts/start.sh
